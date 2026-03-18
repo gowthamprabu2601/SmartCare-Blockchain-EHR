@@ -1,0 +1,17 @@
+# Security & Credentials (NEVER UPLOAD)
+.env
+secret.key
+
+# Local Databases & Auto-generated Files
+database.json
+contract_data.json
+
+# Python Virtual Environments & Cache
+__pycache__/
+*.pyc
+venv/
+env/
+
+# OS generated files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,81 @@
+Project vs. Real-Time/Real-World Systems
+
+
+
+1. Data Storage
+🔹 SmartCare (Your Project)
+
+Uses encrypted database.json file
+
+🔹 Real-World Systems
+
+Use cloud storage like:
+
+AWS S3
+
+Google Cloud Storage
+
+IPFS (decentralized)
+
+
+
+
+
+🔗 2. Blockchain Layer
+🔹 SmartCare
+
+Uses Ganache (local blockchain)
+
+🔹 Real-World Systems
+
+Hyperledger Fabric
+
+Ethereum Mainnet
+
+Polygon
+
+
+
+🧠 3. AI Symptom Checker
+🔹 SmartCare
+
+Rule-based JavaScript logic (dictionary)
+
+🔹 Real-World Systems
+
+AI models like:
+
+Med-PaLM
+
+GPT-4
+
+
+
+🔐 4. Encryption
+🔹 SmartCare
+
+Python Cryptography (Fernet)
+
+🔹 Real-World Systems
+
+AES-256
+
+RSA encryption
+
+
+
+💻 5. Frontend Rendering
+🔹 SmartCare
+
+Vanilla JavaScript SPA
+
+Bootstrap for UI
+
+🔹 Real-World Systems
+
+React.js
+
+Next.js
+
+Angular
+

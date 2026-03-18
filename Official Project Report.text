@@ -1,0 +1,15 @@
+Project Title: SmartCare - Blockchain-Secured Electronic Health Record (EHR) & Hospital Management System
+Domain: Healthcare Technology (HealthTech) / Web3 / Full-Stack Development
+1. Project Objective
+The healthcare industry faces critical challenges regarding data tampering, unauthorized access to medical records, and slow emergency response times. The objective of SmartCare is to build a decentralized, secure, and highly responsive Single-Page Application (SPA) that ensures the absolute integrity of patient data using Blockchain technology, while providing intuitive tools like AI symptom checking and GPS-based emergency routing.
+2. Technologies Used
+Frontend: HTML5, CSS3, Vanilla JavaScript, Bootstrap 5 (Glassmorphism UI)
+Data Visualization: Chart.js (for patient vitals analytics)
+Backend Server: Python, Flask, RESTful APIs
+Blockchain Engine: Solidity (Smart Contracts), Web3.py, Ganache (Local Ethereum Testnet)
+Data Security: Cryptography (Fernet Symmetric Encryption), SHA-256 Hashing
+3. Core Features & Architecture
+Blockchain Health Dashboard: Medical data (blood pressure, condition, heart rates) is encrypted using a Fernet key and stored off-chain. A SHA-256 cryptographic hash of the data is generated and stored on-chain (via Smart Contract). When data is fetched, the system recalculates the hash and compares it against the blockchain to instantly detect tampering.
+AI Symptom Checker: A fast, rule-based algorithmic engine that analyzes patient input (e.g., "fever and chest pain") and automatically routes them to the correct medical department (e.g., Cardiology).
+Smart Appointment Booking: A dynamic, asynchronous booking portal that manages doctor availability and stores appointments seamlessly without page reloads.
+Emergency Locator: Integrates HTML5 Geolocation API to instantly fetch the user's live GPS coordinates and automatically route them to the nearest hospital via Google Maps.
